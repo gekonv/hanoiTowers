@@ -1,0 +1,4 @@
+C:\Users\honza\AppData\Local\Programs\CLion\bin\cmake\win\x64\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=C:/Users/honza/AppData/Local/Programs/CLion/bin/ninja/win/x64/ninja.exe -G Ninja -S C:\Users\honza\Desktop\cvut\3.semestr\pcc\pcc-semestralka -B C:\Users\honza\Desktop\cvut\3.semestr\pcc\pcc-semestralka\cmake-build-debug
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: C:/Users/honza/Desktop/cvut/3.semestr/pcc/pcc-semestralka/cmake-build-debug
