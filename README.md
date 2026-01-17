@@ -1,4 +1,6 @@
 # PCC - semestrální úloha
+* Hra hanojské věže v C++ využívající více vláken
+
 
 ## Kód
 * Obsahuje váš kód CMakeLists.txt přes který se vaše semestrálka dá postavit?
@@ -24,8 +26,6 @@
   * ano řešení jsme zkontroloval přes valgrind
   * ![img.png](img.png)
 ## Zpráva
-* Obsahuje vaše zpráva hash commitu (nebo tag), vůči kterému byla napsaná?
-  * nevim co přesně znamená
 * Obsahuje vaše zpráva popis zadání?
   * zadání:
     * implementoval jsem hru Hanojské věže
